@@ -1,0 +1,2 @@
+# kopiku
+tugas uts
